@@ -1,26 +1,14 @@
- <div align="center">
+<div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:000000,100:181818&height=200&section=header&text=Adal%20Zuhair%20Bhuiyan&fontSize=44&fontColor=ffffff&fontAlignY=40&desc=AB%E2%80%9401%20%20/%20%20AGENTIC%20ENGINEERING&descSize=13&descAlignY=65&descColor=aaaaaa" width="100%" alt="Adal Zuhair Bhuiyan"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:000000,100:181818&height=200&section=header&text=Adal%20Zuhair%20Bhuiyan&fontSize=44&fontColor=ffffff&fontAlignY=40&desc=BUILDER%20%20/%20%20FEWERLABS&descSize=13&descAlignY=65&descColor=aaaaaa" width="100%" alt="Adal Zuhair Bhuiyan"/>
 
 <br/>
-
-<a href="https://adalbhuiyan.space">
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&duration=3200&pause=1000&color=FFFFFF&background=00000000&center=true&vCenter=true&width=650&lines=Vibe+coding+gets+you+started.;A+system+gets+you+shipped.;Reliability+is+a+design+decision." alt="Personal philosophy"/>
-</a>
-
-<br/><br/>
 
 <a href="https://adalbhuiyan.space"><img src="https://img.shields.io/badge/WEBSITE-000000?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
 <a href="https://linkedin.com/in/adalbhuiyan"><img src="https://img.shields.io/badge/LINKEDIN-000000?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 <a href="https://x.com/logzbyadal"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" /></a>
 <a href="https://youtube.com/@logzbyadal"><img src="https://img.shields.io/badge/YOUTUBE-000000?style=for-the-badge&logo=youtube&logoColor=white" /></a>
 <a href="mailto:adalzuhair.info@gmail.com"><img src="https://img.shields.io/badge/EMAIL-000000?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-
-<br/><br/>
-
-**Building things that work beyond the demo.**
-
-*Documenting the climb from vibe coding to agentic engineering.*
 
 </div>
 
@@ -46,138 +34,9 @@ location: Bangladesh · UTC+6
 
 ---
 
-### `02 / THE ENGINEERING LADDER`
-
-From asking AI for help to engineering systems that can operate in the real world.
+### `02 / SELECTED BUILDS`
 
 <table>
-<tr>
-<td width="75">
-
-**L05**
-
-</td>
-<td>
-
-**Systems that touch the real world**
-
-Agents on hardware. State, approvals, logs and safe failure.
-
-</td>
-</tr>
-<tr>
-<td>
-
-**L04**
-
-</td>
-<td>
-
-**Agentic engineering**
-
-Plans, rules, tests, small changes and human review.
-
-</td>
-</tr>
-<tr>
-<td>
-
-**L03**
-
-</td>
-<td>
-
-**Vibe coding**
-
-Describe outcomes. Let models work across the project.
-
-</td>
-</tr>
-<tr>
-<td>
-
-**L02**
-
-</td>
-<td>
-
-**Generating pieces**
-
-Delegate functions, tests and migrations.
-
-</td>
-</tr>
-<tr>
-<td>
-
-**L01**
-
-</td>
-<td>
-
-**Chat as a reference**
-
-Ask questions, understand the answer, make changes yourself.
-
-</td>
-</tr>
-<tr>
-<td>
-
-**L00**
-
-</td>
-<td>
-
-**Autocomplete**
-
-One line at a time. You own the design.
-
-</td>
-</tr>
-</table>
-
-<div align="center">
-
-[**Explore the full framework →**](https://adalbhuiyan.space/writing/levels-of-building-with-ai/)
-
-</div>
-
----
-
-### `03 / SELECTED BUILDS`
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-<h3>🤖 MuseBot AI</h3>
-
-An autonomous museum guide robot that follows exhibit routes, explains exhibits aloud and answers visitor questions using verified exhibit information.
-
-**Recognition**
-
-🥈 Silver · WRO Asia-Pacific Open Championship 2026
-
-`Raspberry Pi` `Arduino` `Python` `LLM` `STT/TTS`
-
-[Repository →](https://github.com/nebucoders/MuseBot)
-
-</td>
-<td width="50%" valign="top">
-
-<h3>⛰️ Landslide Early Warning</h3>
-
-A low-cost monitoring system that tracks soil moisture and ground movement to detect potential slope instability and trigger alerts.
-
-**Built with NebuCoders**
-
-`Arduino` `C++` `Sensors` `Web simulator`
-
-[Repository →](https://github.com/nebucoders/Landslide-Early-Warning-System)
-
-</td>
-</tr>
 <tr>
 <td width="50%" valign="top">
 
@@ -194,7 +53,7 @@ A desktop application that helps teachers send absence alerts, receipts and acad
 </td>
 <td width="50%" valign="top">
 
-<h3>F. FewerLabs</h3>
+<h3>🧪 FewerLabs</h3>
 
 A small software studio building applications, AI workflows and automations that solve specific problems properly.
 
@@ -210,7 +69,7 @@ A small software studio building applications, AI workflows and automations that
 
 ---
 
-### `04 / TECHNOLOGY`
+### `03 / TECHNOLOGY`
 
 <div align="center">
 
@@ -220,7 +79,7 @@ A small software studio building applications, AI workflows and automations that
 
 ---
 
-### `05 / GITHUB ACTIVITY`
+### `04 / GITHUB ACTIVITY`
 
 <div align="center">
 
@@ -232,17 +91,11 @@ A small software studio building applications, AI workflows and automations that
 
 <img width="75%" src="https://streak-stats.demolab.com?user=dev-adalz&hide_border=true&background=000000&ring=FFFFFF&fire=FFFFFF&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=FFFFFF&sideLabels=B0B0B0&dates=808080&stroke=333333" alt="GitHub streak"/>
 
-<br/><br/>
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=dev-adalz&bg_color=000000&color=b0b0b0&line=ffffff&point=ffffff&area=true&area_color=333333&hide_border=true" alt="Contribution graph"/>
-
 </div>
 
 ---
 
-### `06 / WRITING & IDEAS`
-
-A few things I've been thinking about, building and documenting.
+### `05 / WRITING`
 
 | ARTICLE | DATE |
 |:--|:--:|
@@ -260,7 +113,7 @@ A few things I've been thinking about, building and documenting.
 
 ---
 
-### `07 / THE RECORD`
+### `06 / THE RECORD`
 
 ```text
 2026    🥈  WRO Asia-Pacific Open Championship
@@ -274,23 +127,9 @@ A few things I've been thinking about, building and documenting.
 2024    ▸   Co-founded NebuCoders
 ```
 
----
-
 <div align="center">
 
 <br/>
-
-**Reliability is a design decision, not a final polish.**
-
-<br/>
-
-*Still climbing. Still building. Still figuring it out.*
-
-<br/>
-
-<a href="https://adalbhuiyan.space"><img src="https://img.shields.io/badge/adalbhuiyan.space-000000?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
-
-<br/><br/>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:181818,100:000000&height=55&section=footer" width="100%"/>
 
