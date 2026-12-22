@@ -40,15 +40,15 @@ location: Bangladesh · UTC+6
 <tr>
 <td width="50%" valign="top">
 
-<h3>💬 TeachifyBD Helper</h3>
+<h3>↩️ Oops</h3>
 
-A desktop application that helps teachers send absence alerts, receipts and academic results to families through their own WhatsApp.
+Undo for AI agents. When one deletes or changes the wrong files, it brings them back and keeps your own edits.
 
-**Part of TeachifyBD**
+**Open source**
 
-`Desktop` `WhatsApp` `Electron` `Cross-platform`
+`CLI` `Go` `MCP` `Claude Code`
 
-[Repository →](https://github.com/dev-adalz/teachify-helper)
+[Repository →](https://github.com/dev-adalz/oops)
 
 </td>
 <td width="50%" valign="top">
